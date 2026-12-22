@@ -1,0 +1,3 @@
+# Clangfort — app-ads.txt (IAB Tech Lab). Alan adinin KOKUNDE durmali: https://madenkoray.github.io/app-ads.txt
+# f08c47fec0942fa0 = Google sertifika yetkilisi kimligi (sabit). pub-8916802900427462 = AdMob > Ayarlar > Hesap bilgileri > Yayinci kimligi (pub-XXXXXXXXXXXXXXXX).
+google.com, pub-8916802900427462, DIRECT, f08c47fec0942fa0
