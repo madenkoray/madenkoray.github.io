@@ -1,0 +1,142 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Gizlilik Politikası · Clangfort</title>
+<link rel="canonical" href="https://madenkoray.github.io/tr/gizlilik.html">
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<header>
+  <a class="logo" href="../">Clangfort</a>
+  <nav>
+    <a href="gizlilik.html" aria-current="page">Gizlilik</a>
+    <a href="kosullar.html">Koşullar</a>
+    <a href="veri-silme.html">Veri silme</a>
+    <a href="destek.html">Destek</a>
+    <a href="../en/privacy.html" lang="en">English</a>
+  </nav>
+</header>
+<main>
+<h1>Clangfort — Gizlilik Politikası ve Aydınlatma Metni</h1>
+<p class="tarih">Son güncelleme: 22 Aralık 2026 · Geliştirici: Koray Maden · İletişim: <a href="mailto:madenkorayy@gmail.com">madenkorayy@gmail.com</a></p>
+
+<h2>1. Biz kimiz</h2>
+<p>Clangfort ("Oyun"), Türkiye'de yaşayan bağımsız geliştirici Koray Maden ("biz") tarafından yayınlanan iOS ve Android oyunudur.
+İletişim: <a href="mailto:madenkorayy@gmail.com">madenkorayy@gmail.com</a>, Türkiye.</p>
+
+<h2>2. Kısaca</h2>
+<div class="kart iyi">
+<ul>
+  <li><strong>Hesap isteğe bağlıdır.</strong> Oyunu misafir olarak oynarsın; hiçbir özellik girişe kilitli değildir. Misafirken oyun internete yalnız satın alma ve reklam için bağlanır; bize senin hakkında hiçbir veri gelmez.</li>
+  <li>İstersen Ayarlar → kişi simgesinden <strong>Facebook</strong> ya da <strong>Apple</strong> ile giriş yaparsın. O zaman ilerlemenin bir
+      kopyası buluta kaydedilir ve başka cihazda geri gelir. Bunun için sağlayıcının verdiği hesap kimliği ve e-posta adresi tutulur
+      (ayrıntı aşağıda). Adın ve profil fotoğrafın tutulmaz.</li>
+  <li>Hesabını ve buluttaki kaydını <strong>oyunun içinden</strong> istediğin an silebilirsin (Ayarlar → kişi → çöp kutusu).</li>
+  <li>Oyun Google AdMob ile reklam gösterir: izlemeyi senin seçtiğin ödüllü reklamlar ve kazandığın bazı seviyelerin sonunda atlanabilen bir reklam. Google bunun için cihaz verisi işler (3a). Tek seferlik “reklamları kapat” satın alması seviye sonu reklamlarını kaldırır, ödülleri izlemeden verir. Analiz kodu ve Facebook SDK'sı yoktur. Kişisel verini satmıyoruz.</li>
+  <li>Satın almalar resmi <strong>Google Play</strong> ya da <strong>Apple App Store</strong> ödeme sistemiyle yapılır. Kart bilgilerin bize hiç gelmez.</li>
+</ul>
+</div>
+
+<h2>3. Ne nerede saklanır</h2>
+<table>
+  <tr><th>Nerede</th><th>Veri</th><th>Amaç</th></tr>
+  <tr><td>Yalnız cihazında</td><td>Oyun ilerlemesi ve eşyalar, ayarlar, yaş grubun / doğum yılın (yalnız yıl), rastgele bir Oyuncu Kimliği (Player ID, 16 karakter, ör.
+  <code>3f9a0c1d7e2b4a65</code>), oyun olaylarının yerel günlüğü (ör. seviye başladı/bitti); giriş yaptıysan oturum belirteci</td>
+  <td>Oyunu çalıştırmak. Doğum yılı ve yerel günlük hiçbir yere gönderilmez. Player ID hiçbir cihaz kimliğiyle ilgisi olmayan rastgele bir sayıdır;
+  Ayarlar (dişli) → bilgi (i) ekranında görünür, bize yazarsan belirtebilirsin.</td></tr>
+  <tr><td>Bulut hesabı — <strong>yalnız giriş yaparsan</strong> (Supabase altyapısı, AB / Frankfurt bölgesi)</td>
+  <td>Rastgele hesap kimliği; giriş sağlayıcısı (Facebook / Apple) ve o sağlayıcıdaki kullanıcı kimliğin; sağlayıcının verdiği e-posta adresi
+  (Apple'da "e-postamı gizle" seçtiysen Apple'ın aktarma adresi); giriş zamanları ve güvenlik günlüğündeki IP adresi; oyun kaydının bir kopyası
+  (ilerleme, eşyalar, oyun içi para, ayarlar, Player ID; doğum yılı hariç); Apple ile girdiysen Apple'ın verdiği yenileme belirteci</td>
+  <td>İsteğe bağlı hesabı ve bulut kaydını sağlamak (cihaz değişince ilerlemenin geri gelmesi), hesabı kötüye kullanıma karşı korumak.
+  Facebook ve Apple girişte ad ve profil fotoğrafı da gönderir: bunlar sunucuya ulaştığı anda otomatik silinir, kullanılmaz. E-posta adresini
+  kimlik eşleştirmesi dışında kullanmayız; sana e-posta göndermeyiz, oyunda gösterilmez.</td></tr>
+  <tr><td>Facebook (Meta) — yalnız Facebook ile girersen</td><td>Facebook Girişi'ni kullandığın bilgisi</td>
+  <td>Giriş. Oyun yalnız temel profil kimliğini ister (Supabase'in sabit kapsamı: kimlik + e-posta); arkadaş listesi, gönderi
+  ya da uygulama olayı istenmez ve gönderilmez.</td></tr>
+  <tr><td>Game Center (Apple) / Google Play Oyunlar — cihazında bu hesap açıksa</td><td>Toplam yıldız ve sonsuz mod rekoru (liderlik tablosu),
+  açılan başarımlar</td><td>Skorları ve başarımları sana (ve Game Center / Play Oyunlar ayarlarına göre arkadaşlarına) göstermek. Bunu Apple ya da
+  Google işler; Game Center / Play Oyunlar kimliğin bize gelmez.</td></tr>
+  <tr><td>Google Play Faturalandırma / Apple App Store (StoreKit)</td><td>Satın alman (ürün, zaman, makbuz); Google ya da Apple mağaza hesabında işler</td>
+  <td>Ödeme, ürünün teslimi, tek seferlik ürünlerin geri yüklenmesi. Oyun satın almayı cihazında doğrular. Misafirken bununla ilgili hiçbir şey bize gelmez; giriş yaptıysan bulut kaydında satın aldığın ürünlerin listesi ve mağazanın işlem numarası da durur (satın alman cihazların arasında kaybolmasın ya da iki kez verilmesin diye). Ödeme bilgin bize hiç gelmez. Bu veriyi Google ve
+  Apple kendi gizlilik politikalarına göre işler.</td></tr>
+  <tr><td>Cihaz yedeğin (açtıysan)</td><td>Oyunun cihazdaki verisinin bir kopyası</td>
+  <td>Android Yedekleme (Google hesabı) ve iCloud Yedekleme / bilgisayar yedeği (Apple) oyunun verisini içerebilir; telefonu yedekten geri
+  yüklediğinde ilerlemen geri gelir. Bunu sen cihaz ayarlarından yönetirsin; bu yedeklere bizim erişimimiz yoktur.</td></tr>
+</table>
+<p>Misafirken oyun internete yalnız satın alma ve reklam (ve cihazında açıksa Game Center / Play Oyunlar) için bağlanır. Bütün bağlantılar şifrelidir (HTTPS).
+Oyun ayarlarındaki kalkan simgesi bu metni tarayıcıda açar; bu sitede çerez, analiz ya da izleme yoktur.</p>
+<p>Bize e-posta yazarsan e-posta adresini ve mesajını yalnız sana cevap vermek için kullanırız.</p>
+
+<h2>3a. Reklamlar (Google AdMob)</h2>
+<p>Reklam göstermek, tekrarını sınırlamak, ölçmek ve sahteciliği önlemek için oyundaki Google yazılımı şunları işler: IP adresi (ve ondan çıkarılan yaklaşık konum),
+cihazın reklam kimliği (Android reklam kimliği; iPhone'da IDFA yalnız izlemeye izin verirsen), reklamlarla etkileşimin, tanılama ve performans verisi. Bu veri bize gelmez;
+yalnız toplam sayıları görürüz. Google'ın açıklaması: <a href="https://policies.google.com/technologies/partner-sites">policies.google.com/technologies/partner-sites</a>.</p>
+<ul>
+  <li><strong>AB, Birleşik Krallık, İsviçre:</strong> ilk reklamdan önce Google'ın onay formu çıkar. Seçimini Ayarlar → gizlilik seçenekleri düğmesinden değiştirebilirsin.</li>
+  <li><strong>iPhone / iPad:</strong> reklam kimliği (IDFA) yalnız iOS sorduğunda izlemeye izin verirsen kullanılır. İzin vermezsen oyun aynı şekilde çalışır.</li>
+  <li><strong>Android:</strong> reklam kimliğini Ayarlar → Google → Reklamlar bölümünden silebilir ya da sıfırlayabilirsin.</li>
+  <li><strong>13 yaş altı:</strong> reklam istekleri çocuğa yönelik olarak işaretlenir: kişiselleştirilmiş reklam ve reklam kimliği yok. <strong>13-17 yaş:</strong> istekler rıza yaşının altı olarak işaretlenir: kişiselleştirilmiş reklam yok.</li>
+  <li>Yaş sorusu (4. bölüm) cevaplanmadan hiçbir reklam istenmez.</li>
+</ul>
+<h2>4. Yaş sorusu</h2>
+<p>İlk reklamdan önce ya da giriş yapmak istediğinde oyun yaş grubunu sorar (0-12 / 13-17 / 18+; nötr ekran, varsayılan seçim yok). Cevap yalnız cihazında
+saklanır, buluta gönderilmez. 13 yaşından küçüksen giriş seçenekleri (Facebook ve Apple) <strong>hiç gösterilmez</strong>: oyun misafir
+olarak eksiksiz oynanır ve çocuktan hesap verisi alınmaz.</p>
+
+<h2>5. Hukuki sebep (KVKK, GDPR)</h2>
+<ul>
+  <li>Hesap ve bulut kaydı: giriş yaparak istediğin hizmetin sunulması — sözleşmenin ifası (KVKK md. 5/2-c; GDPR md. 6/1-b).</li>
+  <li>Güvenlik günlüğü (giriş zamanı, IP, en çok 30 gün): hesabı kötüye kullanıma karşı koruma meşru menfaati (KVKK md. 5/2-f; GDPR md. 6/1-f).</li>
+  <li>Reklamlar: AB, Birleşik Krallık ve İsviçre'de açık rızan (GDPR md. 6/1-a); Türkiye'de oyunu finanse etme meşru menfaati (KVKK md. 5/2-f), 18 yaş altına kişiselleştirilmemiş reklamla.</li>
+  <li>Destek e-postaları: sana cevap verme meşru menfaati (KVKK md. 5/2-f; GDPR md. 6/1-f).</li>
+</ul>
+<p><b>Yurt dışına aktarım:</b> bulut hesabı Supabase, Inc. (ABD) altyapısında, AB'deki (Frankfurt) veri merkezinde tutulur. Aktarım
+KVKK md. 9 ve GDPR 46. madde kapsamında standart sözleşme hükümleriyle yapılır. Giriş yapmazsan hesap verisi aktarılmaz. Reklam verisini Google (Google Ireland Ltd. / Google LLC) kendi aktarım güvenceleriyle işler.</p>
+
+<h2>6. Üçüncü taraflar</h2>
+<ul>
+  <li>Supabase (hesap ve bulut kaydı altyapısı; veri işleyen): <a href="https://supabase.com/privacy">supabase.com/privacy</a></li>
+  <li>Meta (Facebook Girişi, yalnız Facebook ile girersen): <a href="https://www.facebook.com/privacy/policy/">facebook.com/privacy/policy</a></li>
+  <li>Google (AdMob reklamları, Google Play, Play Oyunlar, Android Yedekleme): <a href="https://policies.google.com/privacy?hl=tr">policies.google.com/privacy</a></li>
+  <li>Apple (App Store, Apple ile Giriş, Game Center, iCloud): <a href="https://www.apple.com/tr/legal/privacy/">apple.com/tr/legal/privacy</a></li>
+</ul>
+
+<h2>7. Saklama süresi</h2>
+<ul>
+  <li>Cihazdaki veri: oyunu kaldırana ya da verisini silene kadar.</li>
+  <li>Bulut hesabı ve bulut kaydı: hesabını silene kadar. Silince hemen silinir; Apple ile girdiysen Apple'daki oyun yetkisi de iptal edilir.</li>
+  <li>Güvenlik günlüğü (giriş zamanı, IP): en çok 30 gün.</li>
+  <li>Cihaz yedekleri: Google ya da Apple yedekleme ayarlarına göre.</li>
+  <li>Satın alma kayıtları: Google ya da Apple tarafından, kendi politikaları ve vergi mevzuatına göre.</li>
+  <li>Destek e-postaları: en çok 2 yıl; istersen daha önce silinir.</li>
+</ul>
+
+<h2>8. Hakların</h2>
+<p><b>KVKK md. 11 ve GDPR:</b> elimizdeki kişisel verine (giriş yaptıysan bulut hesabın, ayrıca destek e-postaları) erişmeyi, düzeltilmesini ya da
+silinmesini isteyebilir, işlemeye itiraz edebilir ve Kişisel Verileri Koruma Kurumu'na (AB'de kendi veri koruma otoritene) şikâyette bulunabilirsin.
+Hesabını oyunun içinden kendin silebilirsin; diğer istekler için bize yaz, 30 gün içinde ücretsiz cevap veririz.</p>
+<p><b>Kaliforniya (CCPA/CPRA) ve diğer ABD eyaletleri:</b> kişisel bilgiyi para karşılığı satmıyoruz. Google'ın kişiselleştirilmiş reklamları bu yasaların bazılarında “paylaşım” ya da hedefli reklam sayılabilir; sunulduğu yerde Ayarlar → gizlilik seçeneklerinden ya da cihazının reklam kimliği ayarından çıkabilirsin. 18 yaş altında bunu hiç yapmayız.</p>
+
+<h2>9. Verini silmek</h2>
+<p>Giriş yaptıysan: Ayarlar (dişli) → kişi simgesi → çöp kutusu (iki kez dokun). Hesabın ve buluttaki kaydın hemen silinir; cihazındaki ilerleme
+misafir olarak kalır. Oyunu kaldırmak cihazındaki bütün veriyi siler. Facebook ile girdiysen oyunun Facebook bağlantısını Facebook → Ayarlar →
+Uygulamalar ve İnternet Siteleri'nden de kaldırabilirsin. Cihaz yedekleri dahil adım adım: <a href="veri-silme.html">Veri silme</a>.</p>
+
+<h2>10. Çocuklar</h2>
+<p>13 yaşından küçük oyunculara giriş seçeneği gösterilmez; onlardan hesap ya da bulut verisi toplanmaz. Onlara gösterilen reklamlar kişiselleştirilmez ve reklam kimliği kullanılmaz (3a). Oyunda sohbet yoktur.
+Game Center ve Play Oyunlar, Apple ve Google'ın kendi çocuk hesabı kurallarıyla çalışır. Bir çocuğun bize kişisel veri gönderdiğini
+düşünüyorsan yaz, sileriz.</p>
+
+<h2>11. Değişiklikler</h2>
+<p>İleriki bir sürüm analiz ya da yeni bir çevrimiçi özellik eklerse bu metni ve mağazadaki gizlilik etiketlerini o sürüm yayınlanmadan
+<strong>önce</strong> güncelleriz ve sürüm notlarında belirtiriz. Bu metin <code>https://madenkoray.github.io/tr/gizlilik.html</code> adresinde yayınlanır.</p>
+
+<h2>12. İletişim</h2>
+<p>Koray Maden · Türkiye · <a href="mailto:madenkorayy@gmail.com">madenkorayy@gmail.com</a></p>
+</main>
+<footer><a href="../">Clangfort</a> · © 2026 Koray Maden</footer>
+</body>
+</html>
